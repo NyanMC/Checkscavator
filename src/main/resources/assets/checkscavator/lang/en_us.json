@@ -1,5 +1,7 @@
 {
   "itemGroup.checkscavator": "Example Mod Tab",
   "block.checkscavator.example_block": "Example Block",
-  "item.checkscavator.example_item": "Example Item"
+  "item.checkscavator.example_item": "Example Item",
+  "item.checkscavator.true_pick": "True Golden Pick",
+  "tooltip.checkscavator.true_pick": "Instantly mines a single layer"
 }
