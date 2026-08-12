@@ -9,7 +9,6 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jetbrains.annotations.NotNull;
-import page.chromanyan.checkscavator.Checkscavator;
 
 import java.util.List;
 
@@ -29,7 +28,7 @@ public class TruePickItem extends PickaxeItem {
     @Override
     public boolean mineBlock(@NotNull ItemStack itemStack, @NotNull Level level, @NotNull BlockState blockState, @NotNull BlockPos blockPos, @NotNull LivingEntity livingEntity) {
         if (!super.mineBlock(itemStack, level, blockState, blockPos, livingEntity)) return false;
-        if (!(livingEntity instanceof Player player)) return false;
+        if (!(livingEntity instanceof Player)) return false;
         BlockPos initialPos = level.getChunkAt(blockPos).getPos().getWorldPosition();
 
         for (int x = initialPos.getX(); x < initialPos.getX() + 16; x++) {
