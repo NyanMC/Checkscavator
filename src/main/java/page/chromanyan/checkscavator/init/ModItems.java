@@ -1,0 +1,13 @@
+package page.chromanyan.checkscavator.init;
+
+import net.minecraft.world.item.Item;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import page.chromanyan.checkscavator.Checkscavator;
+import page.chromanyan.checkscavator.content.item.TruePickItem;
+
+public class ModItems {
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Checkscavator.MODID);
+
+    public static final DeferredItem<Item> TRUE_PICK = ITEMS.register("true_pick", TruePickItem::new);
+}
