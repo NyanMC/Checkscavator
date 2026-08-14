@@ -1,8 +1,7 @@
 {
-  "itemGroup.checkscavator": "Example Mod Tab",
-  "block.checkscavator.example_block": "Example Block",
-  "item.checkscavator.example_item": "Example Item",
+  "itemGroup.checkscavator": "Checkscavator",
   "item.checkscavator.true_pick": "True Golden Pick",
   "tooltip.checkscavator.true_pick": "Instantly mines a single layer",
-  "attribute.checkscavator.break_cooldown": "Break Cooldown"
+  "attribute.checkscavator.break_cooldown": "Break Cooldown",
+  "block.checkscavator.infernium_ore": "Infernium Ore"
 }

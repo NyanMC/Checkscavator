@@ -21,6 +21,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.slf4j.Logger;
 import page.chromanyan.checkscavator.init.ModAttributes;
+import page.chromanyan.checkscavator.init.ModBlocks;
 import page.chromanyan.checkscavator.init.ModItems;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
@@ -40,6 +41,7 @@ public class Checkscavator {
         modEventBus.addListener(this::commonSetup);
 
         ModAttributes.ATTRIBUTES.register(modEventBus);
+        ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
 
